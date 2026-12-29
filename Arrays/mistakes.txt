@@ -1,0 +1,21 @@
+Concepts to strengthen
+1. Index vs Value
+High priority
+
+nums[i], hash[i], hash[nums[i]]
+2. Loop boundaries
+High priority
+
+i3. Assignment vs comparisonHigh priority
+
+= and ==4. Boolean logicPractice
+
+true, false, !, found variable5. Edge casesPractice
+
+Empty array, first missing, last missing6. Return statementsPractice
+
+Every possible execution path should return a value.
+ 1. if we dont want ki ek certain condition ke bd inner loop na chale to simply break
+ 2.is m galti ye thi ki agar koi array aise hai say 0 1 2 toh koi element missing ni h toh function
+reaches its end without returning anything so take care about edge cases
+3.mistake was choosing when to use assignment = and when to use equality == 
